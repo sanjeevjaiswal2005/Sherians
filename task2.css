@@ -1,0 +1,41 @@
+@font-face {
+  font-family: den;
+  src: url(/Fire\ Ace\ Free\ Trial.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100vh;
+  width: 100%;
+}
+
+.main {
+  background-image: url("https://images.unsplash.com/photo-1652769924904-c316754e354d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1333");
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  padding: 40px;
+  color: white;
+  font-family: den;
+}
+button {
+  padding: 20px 40px 20px 40px;
+  margin-top: 40px;
+  border-radius: 5px;
+  background-color: transparent;
+  color: white;
+  font-weight: 400;
+}
+
+button:hover {
+  background-color: darkorange;
+  transform: scale(1.05);
+}

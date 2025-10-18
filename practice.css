@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.box {
+  height: 200px;
+  width: 200px;
+  background-color: red;
+  margin: 200px;
+  /* background: linear-gradient(red 10%, yellow 50%, pink 40%); */
+  /* background: radial-gradient(to right yellow, red,blue); */
+  background: conic-gradient(red, blue, yellow,red);
+}

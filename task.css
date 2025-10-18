@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100 auto;
+  width: 100%;
+  background-color: whitesmoke;
+}
+.container {
+  height: 100%;
+  width: 100%;
+}
+
+.profile {
+  height: 25%;
+  background-color: rgb(4, 4, 23);
+  color: white;
+  text-align: center;
+  padding: 70px;
+}
+.profile h1 {
+  font-weight: 900;
+  padding-bottom: 20px;
+}
+
+.about {
+  /* margin-right: 100px;
+  margin-left: 100px;
+  margin-top: 22px; */
+  margin: 22px 100px 22px 100px;
+  text-align: center;
+  background-color: white;
+  height: 30%;
+  padding: 40px;
+  border-radius: 5px;
+}
+#abt {
+  text-transform: uppercase;
+  padding-bottom: 10px;
+  font-size: 900;
+}
+
+.education {
+  background-color: rgb(211, 233, 241);
+  height: 35%;
+  text-align: center;
+  padding: 40px;
+  margin: 22px 100px 22px 100px;
+  border-radius: 5px;
+}
+.para1 {
+  background-color: white;
+  margin: 22px 100px 7px 100px;
+  padding: 10px;
+  border-radius: 5px;
+}
+.para2 {
+  background-color: white;
+  margin: 0px 100px 0px 100px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.skills {
+  background-color: rgb(188, 188, 145);
+  height: 35%;
+  text-align: center;
+  margin: 22px 100px 22px 100px;
+  border-radius: 5px;
+  padding: 40px;
+}
+.para {
+  background-color: white;
+  margin: 22px 150px 0px 150px;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: 900;
+}
+.para3 {
+  background-color: white;
+  margin: 10px 150px 0px 150px;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: 900;
+}
+
+.projects {
+  background-color: rgb(190, 152, 184);
+  height: 35%;
+  text-align: center;
+  padding: 40px;
+  margin: 22px 100px 22px 100px;
+  border-radius: 5px;
+}
+
+.contect {
+  background-color: rgb(95, 119, 114);
+  height: 35%;
+  text-align: center;
+  margin: 22px 100px 22px 100px;
+  border-radius: 5px;
+  padding: 40px;
+}
+.footer {
+  background-color: darkolivegreen;
+  height: 20%;
+  color: white;
+  text-align: center;
+  padding: 35px;
+}
+.footer p {
+  font-weight: 100;
+}
